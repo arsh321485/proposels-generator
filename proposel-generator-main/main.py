@@ -159,7 +159,7 @@ security = HTTPBasic()
 
 _cors_origins = os.getenv(
     "CORS_ORIGINS",
-    "http://127.0.0.1:8000,http://localhost:8000",
+    "https://proposels-generator.vercel.app/",
 )
 app.add_middleware(
     CORSMiddleware,
